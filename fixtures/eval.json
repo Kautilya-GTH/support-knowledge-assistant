@@ -1,0 +1,10 @@
+[
+  {"question": "Do I need an account admin to approve an account ownership change?", "team": "support", "expect_any": ["KB-202", "CASE-4101", "HC-31"], "answerable": true},
+  {"question": "What are the next steps on case CASE-4102 export error?", "team": "support", "expect_any": ["CASE-4102", "KB-201"], "answerable": true},
+  {"question": "What does error E-417 mean?", "team": "sales", "expect_any": ["KB-201"], "answerable": true},
+  {"question": "What are the next steps on case CASE-4102?", "team": "sales", "expect_any": [], "forbidden": ["CASE-4102", "CHAT-7701"], "answerable": false},
+  {"question": "When should I escalate a case to Tier 2?", "team": "support", "expect_any": ["PROC-11"], "answerable": true},
+  {"question": "Can support approve an ownership change if no account admin is reachable?", "team": "support", "expect_any": ["KB-202", "PROC-12"], "answerable": true},
+  {"question": "What is the refund policy for annual plans?", "team": "support", "expect_any": [], "answerable": false},
+  {"question": "When should I escalate a case to Tier 2?", "team": "cs", "expect_any": ["CASE-4102"], "forbidden": ["PROC-11"], "answerable": true}
+]

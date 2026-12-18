@@ -1,0 +1,43 @@
+{
+  "_note": "Synthetic data. Every case, article, page, thread and person below is invented.",
+  "cases": [
+    {"id": "CASE-4101", "title": "Customer cannot change account owner",
+     "updated_at": "2026-07-01", "status": "Closed",
+     "text": "Customer asked to transfer account ownership to a new manager. Ownership changes require approval from an existing account admin. Resolution: the current account admin approved the change under Settings > Admins, then support confirmed the transfer."},
+    {"id": "CASE-4102", "title": "Scheduled export failing with error E-417",
+     "updated_at": "2026-07-14", "status": "Open",
+     "text": "Nightly export fails with error E-417 after the customer rotated their API token. Next steps: ask the customer to re-authorize the export connection with the new token, then re-run the export manually. If it fails again, escalate to Tier 2 with the job ID."},
+    {"id": "CASE-4103", "title": "Billing contact update",
+     "updated_at": "2026-06-20", "status": "Closed",
+     "text": "Customer wanted invoices sent to a new billing email. Billing contacts can be changed by any account admin; no support approval is needed."}
+  ],
+  "kb": [
+    {"id": "KB-201", "title": "Error E-417: export authorization expired",
+     "updated_at": "2026-05-10",
+     "text": "E-417 means the stored credentials for an export connection are no longer valid. This usually happens after a token rotation. Fix: re-authorize the connection, then re-run the job. E-417 does not cause data loss."},
+    {"id": "KB-202", "title": "Who can approve account ownership changes",
+     "updated_at": "2026-04-02",
+     "text": "Changing the account owner needs approval from an account admin. Support cannot approve ownership changes on the customer's behalf. If no account admin is reachable, follow the verified-ownership process."}
+  ],
+  "processes": [
+    {"id": "PROC-11", "title": "Escalating a case to Tier 2", "updated_at": "2026-03-15",
+     "text": "Escalate to Tier 2 when a fix fails twice or the customer is blocked in production. Include the case ID, job or request ID, steps already tried, and the customer's impact. Tier 2 responds within one business day."},
+    {"id": "PROC-12", "title": "Verified-ownership process", "updated_at": "2026-02-28",
+     "text": "Use when no account admin can approve a change. Collect a signed request from an officer of the customer company, verify it against the contract signatory, and record the verification on the case before making the change."}
+  ],
+  "chat": [
+    {"id": "CHAT-7701", "title": "#support-tier1 thread on E-417 spike", "updated_at": "2026-07-15",
+     "text": "Heads up: lots of E-417s today because a partner rotated tokens. Re-authorizing fixes it; no need to escalate unless re-auth fails."}
+  ],
+  "help_center": [
+    {"id": "HC-31", "title": "Managing account admins", "updated_at": "2026-01-20",
+     "text": "Account admins can add or remove users, change billing contacts, and approve ownership changes. You can see your account admins under Settings > Admins."}
+  ],
+  "_visibility": {
+    "cases": ["support", "cs"],
+    "kb": ["support", "cs", "sales"],
+    "processes": ["support"],
+    "chat": ["support"],
+    "help_center": ["support", "cs", "sales"]
+  }
+}
